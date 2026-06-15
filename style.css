@@ -1,0 +1,104 @@
+body{
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #87CEEB; /* Light Blue */
+    color: black;
+}
+
+/* Navbar */
+nav{
+    display: flex;
+    flex-direction: column;
+    background-color: #5DADE2;
+    padding: 10px;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    font-weight: bold;
+}
+
+@media (min-width:768px){
+    nav{
+        flex-direction: row;
+        gap: 20px;
+    }
+}
+
+/* Heading */
+h1{
+    text-align: center;
+    color: black;
+}
+
+/* Image */
+img{
+    width: 300px;
+    border-radius: 50px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Video */
+video{
+    width: 50vw;
+    padding: 10px;
+    background-color: #5DADE2;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Table */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #AED6F1;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background-color: #5DADE2;
+}
+
+/* Button */
+button{
+    border: none;
+    padding: 10px 20px;
+    background-color: #5DADE2;
+    color: black;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #3498DB;
+}
+
+/* Grid */
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.box{
+    background-color: #AED6F1;
+    border: 1px solid black;
+    padding: 20px;
+    text-align: center;
+}
+
+@media (max-width:767px){
+    .grid-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
